@@ -1,0 +1,61 @@
+{
+  "dias": ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"],
+  "enfoques": ["Pecho", "Espalda", "Piernas", "Hombros", "Brazos", "Core", "Cuerpo completo", "Cardio", "Descanso"],
+  "segundosPorRepeticion": 3,
+  "intensidad": { "Baja": 0.8, "Media": 1, "Alta": 1.2 },
+  "fuerza": {
+    "Pecho": [
+      { "nombre": "Press de banca", "met": 6 },
+      { "nombre": "Press inclinado con mancuernas", "met": 5 },
+      { "nombre": "Aperturas con mancuernas", "met": 3.5 },
+      { "nombre": "Fondos en paralelas", "met": 6 },
+      { "nombre": "Flexiones", "met": 3.8 }
+    ],
+    "Espalda": [
+      { "nombre": "Dominadas", "met": 6 },
+      { "nombre": "Remo con barra", "met": 5 },
+      { "nombre": "Jalón al pecho", "met": 4.5 },
+      { "nombre": "Remo con mancuerna", "met": 4 },
+      { "nombre": "Peso muerto", "met": 6 }
+    ],
+    "Piernas": [
+      { "nombre": "Sentadilla", "met": 6 },
+      { "nombre": "Prensa de piernas", "met": 5 },
+      { "nombre": "Zancadas", "met": 5 },
+      { "nombre": "Curl femoral", "met": 3.5 },
+      { "nombre": "Elevación de gemelos", "met": 3.5 }
+    ],
+    "Hombros": [
+      { "nombre": "Press militar", "met": 5 },
+      { "nombre": "Elevaciones laterales", "met": 3.5 },
+      { "nombre": "Pájaros", "met": 3.5 },
+      { "nombre": "Press Arnold", "met": 4.5 },
+      { "nombre": "Remo al mentón", "met": 4 }
+    ],
+    "Brazos": [
+      { "nombre": "Curl de bíceps con barra", "met": 3.5 },
+      { "nombre": "Curl martillo", "met": 3.5 },
+      { "nombre": "Press francés", "met": 4 },
+      { "nombre": "Fondos en banco", "met": 4 },
+      { "nombre": "Extensión de tríceps en polea", "met": 3.5 }
+    ],
+    "Core": [
+      { "nombre": "Crunch abdominal", "met": 3.8 },
+      { "nombre": "Elevación de piernas", "met": 4 },
+      { "nombre": "Rueda abdominal", "met": 4.5 },
+      { "nombre": "Russian twist", "met": 4 },
+      { "nombre": "Abdominales en polea", "met": 4 }
+    ]
+  },
+  "cardio": [
+    { "nombre": "Correr", "met": 9.8 },
+    { "nombre": "Caminar rápido", "met": 4.3 },
+    { "nombre": "Bicicleta estática", "met": 7 },
+    { "nombre": "Elíptica", "met": 5 },
+    { "nombre": "Remo (máquina)", "met": 7 },
+    { "nombre": "Saltar a la comba", "met": 11.8 },
+    { "nombre": "Natación", "met": 5.8 },
+    { "nombre": "HIIT", "met": 8 },
+    { "nombre": "Subir escaleras", "met": 8.8 }
+  ]
+}

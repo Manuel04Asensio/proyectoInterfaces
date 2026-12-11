@@ -1,0 +1,48 @@
+{
+  "entrenamientos": [
+    {
+      "id": 1,
+      "dia": "Lunes",
+      "enfoque": "Pecho",
+      "ejercicio": "Press de banca",
+      "series": 4,
+      "repeticiones": 12,
+      "peso": 60,
+      "intensidad": "Alta",
+      "notas": "Última serie controlada"
+    },
+    {
+      "id": 2,
+      "dia": "Martes",
+      "enfoque": "Espalda",
+      "ejercicio": "Dominadas",
+      "series": 3,
+      "repeticiones": 8,
+      "peso": 0,
+      "intensidad": "Media",
+      "notas": "Sin peso adicional"
+    },
+    {
+      "id": 3,
+      "dia": "Miércoles",
+      "enfoque": "Piernas",
+      "ejercicio": "Sentadilla",
+      "series": 4,
+      "repeticiones": 10,
+      "peso": 80,
+      "intensidad": "Alta",
+      "notas": ""
+    },
+    {
+      "id": 4,
+      "dia": "Viernes",
+      "enfoque": "Cardio",
+      "ejercicio": "Correr",
+      "series": 1,
+      "repeticiones": 1,
+      "peso": 0,
+      "intensidad": "Media",
+      "notas": "20 minutos"
+    }
+  ]
+}
